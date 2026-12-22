@@ -1,0 +1,56 @@
+{
+    "name": "noerd/mcp-php",
+    "description": "The MCP endpoint of noerd/framework applications: an assistant such as Claude works with the records, actions and settings of the application as the person who connected it",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "mcp",
+        "noerd",
+        "oauth",
+        "ai"
+    ],
+    "homepage": "https://noerd.dev",
+    "support": {
+        "issues": "https://github.com/noerd-dev/mcp-php/issues",
+        "source": "https://github.com/noerd-dev/mcp-php"
+    },
+    "require": {
+        "php": "^8.5",
+        "laravel/framework": "^13.0",
+        "laravel/mcp": "^1.1",
+        "laravel/passport": "^13.10",
+        "noerd/framework": "^0.2"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.1",
+        "pestphp/pest": "^4.0 || ^5.0",
+        "laravel/pint": "^1.18"
+    },
+    "autoload": {
+        "psr-4": {
+            "Noerd\\Mcp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Noerd\\Mcp\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Noerd\\Mcp\\Providers\\NoerdMcpServiceProvider"
+            ]
+        },
+        "branch-alias": {
+            "dev-main": "0.2.x-dev"
+        }
+    },
+    "minimum-stability": "stable"
+}

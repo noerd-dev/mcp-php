@@ -1,0 +1,51 @@
+title: MCP Access Log
+description: 'Every request an MCP client (e.g. Claude) sent on behalf of a person of this company.'
+about: 'One request an MCP client sent on behalf of a person of the tenant: client, tool, status and duration.'
+access: admin
+channels:
+  - screen
+  #- api
+  - mcp
+openRecord:
+  as: show
+  #in: page # modal | page
+defaultSort:
+  field: created_at
+  direction: desc
+filters:
+  - label: Status
+    field: status
+    type: picklist
+    options:
+      - value: ok
+        label: OK
+      - value: error
+        label: Error
+      - value: refused
+        label: Refused
+columns:
+  - field: created_at
+    label: Requested at
+    type: datetime
+  - field: user_name
+    label: Person
+  - field: client_name
+    label: MCP client
+  - field: tool
+    recordTitle: true
+    label: Tool
+  - field: method
+    label: JSON-RPC method
+  - field: status
+    label: Status
+    type: badge
+    options:
+      - value: ok
+        label: OK
+      - value: error
+        label: Error
+      - value: refused
+        label: Refused
+  - field: duration_ms
+    label: Duration (ms)
+    type: number

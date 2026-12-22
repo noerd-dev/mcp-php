@@ -1,0 +1,58 @@
+title: MCP Request
+description: 'One request of the MCP access log. The log is written by the application and read-only.'
+access: admin
+channels:
+  - screen
+  #- api
+  - mcp
+fields:
+  - field: created_at
+    label: Requested at
+    type: datetime
+    readOnly: true
+    span: 6
+  - field: user_name
+    label: Person
+    type: text
+    readOnly: true
+    span: 6
+  - field: client_name
+    label: MCP client
+    type: text
+    readOnly: true
+    span: 6
+  - field: method
+    label: JSON-RPC method
+    type: text
+    readOnly: true
+    span: 6
+  - field: tool
+    label: Tool
+    type: text
+    readOnly: true
+    span: 6
+  - field: status_label
+    label: Status
+    type: text
+    readOnly: true
+    span: 6
+  - field: duration_ms
+    label: Duration (ms)
+    type: number
+    readOnly: true
+    span: 6
+  - field: error
+    label: Error message
+    type: text
+    readOnly: true
+    span: 12
+  - field: ip
+    label: IP address
+    type: text
+    readOnly: true
+    span: 6
+  - field: arguments_json
+    label: Arguments
+    type: textarea
+    readOnly: true
+    span: 12
